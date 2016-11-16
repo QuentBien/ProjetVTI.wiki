@@ -4,7 +4,13 @@
 https://scotch.io/tutorials/use-ejs-to-template-your-node-application
 
 ## Tuto Node.JS
-https://openclassrooms.com/courses/des-applications-ultra-rapides-avec-node-js/une-premiere-application-avec-node-js
+* https://openclassrooms.com/courses/des-applications-ultra-rapides-avec-node-js/une-premiere-application-avec-node-js
+* https://nodejs.org/en/
+
+## Tuto NoSQL et MongoDB
+* https://fr.wikipedia.org/wiki/NoSQL
+* https://www.mongodb.org/
+* http://webscope.bdpedia.fr/index.php?ctrl=xml
 
 # Lignes de commande
 
