@@ -3,3 +3,17 @@
 ## Créer une branche 
 Sélectioner Master puis taper 
 git checkout -b nomBranche
+
+## Ajouter modifications à ma branche
+git add chemin des fichiers modifiers
+git commit -m "message descriptif"
+git push
+
+## Récupérer changements d'une branche
+Se brancher à la branche :
+git checkout branche
+git pull
+
+## Mettre de côté des modifications (pour changer de branche par exemple) et les récupérer
+git stash
+git stash pop
