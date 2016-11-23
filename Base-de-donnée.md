@@ -3,4 +3,6 @@
 
 * Lien vers la liste des films au format JSON : http://webscope.bdpedia.fr/index.php?ctrl=xml&action=export&option=movies&format=JSON
 
- 
+* Importer le jeu de test
+
+mongoimport --db BD_Films --collection film --type json --file C:\Users\eagle\WebstormProjects\ProjetVTI2/movies.json --jsonArray
