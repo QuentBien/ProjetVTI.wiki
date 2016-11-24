@@ -3,6 +3,6 @@
 
 * Lien vers la liste des films au format JSON : http://webscope.bdpedia.fr/index.php?ctrl=xml&action=export&option=movies&format=JSON
 
-* Importer le jeu de test
+* Importer le jeu de test (local) : mongoimport --db BD_Films --collection film --type json --file C:\Users\eagle\WebstormProjects\ProjetVTI2/movies.json --jsonArray
 
-mongoimport --db BD_Films --collection film --type json --file C:\Users\eagle\WebstormProjects\ProjetVTI2/movies.json --jsonArray
+* Importer le jeu de test (serveur distant azure) : mongoimport --host vtidb.documents.azure.com --port 10250 -u vtidb -p xV1zCzNzwNSuvRYVi2Di33sRF9J8TissXZVPto5y0upA0p5C7c8ifr8hugV5X40h6YAOYqeigpOfXPllR6LLYg== --ssl --sslAllowInvalidCertificates --db BD_Films --collection film --type json --file C:\Users\eagle\WebstormProjects\ProjetVTI2\movies.json --jsonArray
