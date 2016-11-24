@@ -12,4 +12,4 @@ Mise en oeuvre d'une base de donnée NoSQL
    * Création de nouveaux attributs 
    * Modification & Suppression de films
 
-On suppose qu'il n'y a q'un seul organisateur 
+On suppose qu'il n'y a qu'un seul organisateur 
