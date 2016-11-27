@@ -1,6 +1,6 @@
-* Chaîne de connexion à la base **Azure** : mongodb://vtidb:xV1zCzNzwNSuvRYVi2Di33sRF9J8TissXZVPto5y0upA0p5C7c8ifr8hugV5X40h6YAOYqeigpOfXPllR6LLYg==@vtidb.documents.azure.com:10250/?ssl=true 
+* Chaîne de connexion à la base **Azure** : **Expire mi-décembre** mongodb://vtidb:xV1zCzNzwNSuvRYVi2Di33sRF9J8TissXZVPto5y0upA0p5C7c8ifr8hugV5X40h6YAOYqeigpOfXPllR6LLYg==@vtidb.documents.azure.com:10250/?ssl=true 
 
-* Chaîne de connexion à la base **mLab** : 
+* Chaîne de connexion à la base **mLab** : **Limité à 500MB**
 mongodb://vti:miage@ds050869.mlab.com:50869/bd_films
 
 * Lien vers la liste des films au format JSON : http://webscope.bdpedia.fr/index.php?ctrl=xml&action=export&option=movies&format=JSON
